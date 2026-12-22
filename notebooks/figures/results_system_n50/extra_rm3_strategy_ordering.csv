@@ -1,0 +1,19 @@
+metric,alpha,order_mnist,order_cifar10,same
+A1,0.1,fairness > performance > random,performance > fairness > random,False
+A1,0.5,random > fairness > performance,random > performance > fairness,False
+A1,1.0,fairness > performance > random,random > fairness > performance,False
+A_auc,0.1,fairness > random > performance,fairness > performance > random,False
+A_auc,0.5,fairness > random > performance,fairness > random > performance,True
+A_auc,1.0,fairness > random > performance,fairness > random > performance,True
+B1,0.1,fairness > performance > random,performance > fairness > random,False
+B1,0.5,random > performance > fairness,random > performance > fairness,True
+B1,1.0,random > performance > fairness,random > fairness > performance,False
+B1_lastK,0.1,fairness > random > performance,performance > fairness > random,False
+B1_lastK,0.5,random > fairness > performance,random > performance > fairness,False
+B1_lastK,1.0,random > performance > fairness,random > fairness > performance,False
+B3,0.1,random > fairness > performance,random > fairness > performance,True
+B3,0.5,random > fairness > performance,random > fairness > performance,True
+B3,1.0,random > fairness > performance,random > fairness > performance,True
+B4q,0.1,random > fairness > performance,random > fairness > performance,True
+B4q,0.5,random > fairness > performance,random > fairness > performance,True
+B4q,1.0,random > fairness > performance,random > fairness > performance,True

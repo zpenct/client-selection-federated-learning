@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+data/
+# Dokumen biner (naskah Word, PDF paper/proposal) — tidak di-commit
+*.pdf
+*.docx
+
+# Salinan dan arsip lokal
+*(Copy)*
+*.zip
+
+# Alat lokal (asisten AI, knowledge graph)
+.claude/
+.claude-bug/
+graphify-out/
+CLAUDE.md

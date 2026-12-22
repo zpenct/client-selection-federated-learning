@@ -1,0 +1,15 @@
+{
+  "experiment_id": "fairness_cifar10_a1.0_s456_n50",
+  "strategy": "fairness",
+  "dataset": "cifar10",
+  "alpha": 1.0,
+  "seed": 456,
+  "num_rounds": 100,
+  "num_clients": 50,
+  "clients_per_round": 5,
+  "local_epochs": 3,
+  "learning_rate": 0.01,
+  "device": "cpu",
+  "trace_mode": false,
+  "system_hetero": true
+}

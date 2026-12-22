@@ -1,0 +1,302 @@
+{
+  "0": {
+    "compute_speed": 278.53209369547307,
+    "bandwidth": 5.2133978357062345,
+    "num_samples": 1327,
+    "duration": 14.57603607203106
+  },
+  "1": {
+    "compute_speed": 118.83551130646413,
+    "bandwidth": 8.745396565342615,
+    "num_samples": 1909,
+    "duration": 48.36151829130005
+  },
+  "2": {
+    "compute_speed": 105.01804754880776,
+    "bandwidth": 4.691595793055148,
+    "num_samples": 1120,
+    "duration": 32.30925249282034
+  },
+  "3": {
+    "compute_speed": 277.7191485850146,
+    "bandwidth": 1.7173672006630682,
+    "num_samples": 1036,
+    "duration": 12.05101777736588
+  },
+  "4": {
+    "compute_speed": 178.70978111429423,
+    "bandwidth": 14.500893451065952,
+    "num_samples": 1840,
+    "duration": 30.989902997000325
+  },
+  "5": {
+    "compute_speed": 97.19299121635684,
+    "bandwidth": 5.979719485195854,
+    "num_samples": 939,
+    "duration": 29.230520771615918
+  },
+  "6": {
+    "compute_speed": 239.13297079808225,
+    "bandwidth": 7.709875113405701,
+    "num_samples": 1218,
+    "duration": 15.471733613360062
+  },
+  "7": {
+    "compute_speed": 175.06092177964672,
+    "bandwidth": 1.9840172051416614,
+    "num_samples": 926,
+    "duration": 16.613053343003262
+  },
+  "8": {
+    "compute_speed": 147.93650232318655,
+    "bandwidth": 2.22288205193724,
+    "num_samples": 867,
+    "duration": 18.246179970055383
+  },
+  "9": {
+    "compute_speed": 149.52487360456118,
+    "bandwidth": 15.532183551342168,
+    "num_samples": 1203,
+    "duration": 24.231525226025095
+  },
+  "10": {
+    "compute_speed": 109.3552735792318,
+    "bandwidth": 1.1631421758624272,
+    "num_samples": 720,
+    "duration": 21.021701767527478
+  },
+  "11": {
+    "compute_speed": 801.9752233670636,
+    "bandwidth": 33.8286875553918,
+    "num_samples": 1158,
+    "duration": 4.375456592543714
+  },
+  "12": {
+    "compute_speed": 230.1955126513627,
+    "bandwidth": 7.688011840189935,
+    "num_samples": 2111,
+    "duration": 27.703473115765544
+  },
+  "13": {
+    "compute_speed": 204.44810218684623,
+    "bandwidth": 7.2476627060955074,
+    "num_samples": 1177,
+    "duration": 17.474633444904114
+  },
+  "14": {
+    "compute_speed": 138.1063033946415,
+    "bandwidth": 3.81337414547186,
+    "num_samples": 766,
+    "duration": 17.02659558854474
+  },
+  "15": {
+    "compute_speed": 81.02645620079576,
+    "bandwidth": 6.267480380651569,
+    "num_samples": 1394,
+    "duration": 51.84838298681759
+  },
+  "16": {
+    "compute_speed": 320.2869089124809,
+    "bandwidth": 4.829017083371858,
+    "num_samples": 1071,
+    "duration": 10.337425471812441
+  },
+  "17": {
+    "compute_speed": 153.99462428421958,
+    "bandwidth": 6.812096526939698,
+    "num_samples": 839,
+    "duration": 16.561500773364354
+  },
+  "18": {
+    "compute_speed": 39.435636026623676,
+    "bandwidth": 14.010923275081483,
+    "num_samples": 1365,
+    "duration": 103.94548562792953
+  },
+  "19": {
+    "compute_speed": 891.8480756211857,
+    "bandwidth": 0.6162865496333233,
+    "num_samples": 779,
+    "duration": 5.016507624015018
+  },
+  "20": {
+    "compute_speed": 385.99665819617553,
+    "bandwidth": 1.8519309472132042,
+    "num_samples": 606,
+    "duration": 5.507262798341839
+  },
+  "21": {
+    "compute_speed": 185.92892139412947,
+    "bandwidth": 4.178425941512692,
+    "num_samples": 1386,
+    "duration": 22.71679244509843
+  },
+  "22": {
+    "compute_speed": 240.82469588566934,
+    "bandwidth": 9.072914425898333,
+    "num_samples": 994,
+    "duration": 12.545208859991595
+  },
+  "23": {
+    "compute_speed": 103.50603915197452,
+    "bandwidth": 3.1394030059533837,
+    "num_samples": 1375,
+    "duration": 40.32311931639439
+  },
+  "24": {
+    "compute_speed": 138.6028627523214,
+    "bandwidth": 8.350756935263489,
+    "num_samples": 1463,
+    "duration": 31.84284544440011
+  },
+  "25": {
+    "compute_speed": 249.79656816933993,
+    "bandwidth": 3.2526909135122652,
+    "num_samples": 1044,
+    "duration": 12.992192325211091
+  },
+  "26": {
+    "compute_speed": 45.21900485347874,
+    "bandwidth": 8.06272601971218,
+    "num_samples": 1834,
+    "duration": 121.85765425569453
+  },
+  "27": {
+    "compute_speed": 59.672364050704296,
+    "bandwidth": 1.3016476384859144,
+    "num_samples": 976,
+    "duration": 50.20241634877453
+  },
+  "28": {
+    "compute_speed": 113.47158178149803,
+    "bandwidth": 19.175584160736634,
+    "num_samples": 812,
+    "duration": 21.544938985352786
+  },
+  "29": {
+    "compute_speed": 149.69026527625306,
+    "bandwidth": 37.26577410890136,
+    "num_samples": 1291,
+    "duration": 25.913051840346903
+  },
+  "30": {
+    "compute_speed": 164.07478751951524,
+    "bandwidth": 1.1988734178865852,
+    "num_samples": 1026,
+    "duration": 19.991467543756723
+  },
+  "31": {
+    "compute_speed": 202.66408278000674,
+    "bandwidth": 3.2447652323342826,
+    "num_samples": 1328,
+    "duration": 20.11324393189451
+  },
+  "32": {
+    "compute_speed": 294.2331186895694,
+    "bandwidth": 9.62084707143486,
+    "num_samples": 1664,
+    "duration": 17.119627389644826
+  },
+  "33": {
+    "compute_speed": 110.52949187379147,
+    "bandwidth": 19.737976936995814,
+    "num_samples": 1287,
+    "duration": 35.006667898054346
+  },
+  "34": {
+    "compute_speed": 256.54764438059493,
+    "bandwidth": 2.595043072989722,
+    "num_samples": 1296,
+    "duration": 15.724121517191335
+  },
+  "35": {
+    "compute_speed": 175.19878862269448,
+    "bandwidth": 7.934841594031244,
+    "num_samples": 780,
+    "duration": 13.542358493881636
+  },
+  "36": {
+    "compute_speed": 417.0704925149729,
+    "bandwidth": 11.781028803074062,
+    "num_samples": 1393,
+    "duration": 10.145233474565549
+  },
+  "37": {
+    "compute_speed": 1630.4316629843574,
+    "bandwidth": 2.8085551580302432,
+    "num_samples": 888,
+    "duration": 2.159705215989267
+  },
+  "38": {
+    "compute_speed": 419.99636610171825,
+    "bandwidth": 3.127486359146042,
+    "num_samples": 1207,
+    "duration": 9.093667655311373
+  },
+  "39": {
+    "compute_speed": 210.58967901322544,
+    "bandwidth": 6.770737818410639,
+    "num_samples": 815,
+    "duration": 11.828354134827128
+  },
+  "40": {
+    "compute_speed": 171.65115290710443,
+    "bandwidth": 5.132820980895971,
+    "num_samples": 1182,
+    "duration": 20.94587279640355
+  },
+  "41": {
+    "compute_speed": 71.07846822006145,
+    "bandwidth": 1.3010271876777741,
+    "num_samples": 1826,
+    "duration": 78.20477016884577
+  },
+  "42": {
+    "compute_speed": 319.2391832375314,
+    "bandwidth": 2.2533813138694065,
+    "num_samples": 1617,
+    "duration": 15.850824062016391
+  },
+  "43": {
+    "compute_speed": 307.2126479797283,
+    "bandwidth": 10.389812338141503,
+    "num_samples": 1877,
+    "duration": 18.471451930966193
+  },
+  "44": {
+    "compute_speed": 165.58779790107897,
+    "bandwidth": 5.695410413300229,
+    "num_samples": 889,
+    "duration": 16.36553607760841
+  },
+  "45": {
+    "compute_speed": 34.732663149597784,
+    "bandwidth": 0.845382354878624,
+    "num_samples": 835,
+    "duration": 73.86908227958918
+  },
+  "46": {
+    "compute_speed": 191.67308238473782,
+    "bandwidth": 3.9714183840093,
+    "num_samples": 840,
+    "duration": 13.519214867883326
+  },
+  "47": {
+    "compute_speed": 547.8578745303441,
+    "bandwidth": 2.134466815517266,
+    "num_samples": 1384,
+    "duration": 8.270437787893353
+  },
+  "48": {
+    "compute_speed": 174.8314710857425,
+    "bandwidth": 25.081279414573313,
+    "num_samples": 1606,
+    "duration": 27.616843613926754
+  },
+  "49": {
+    "compute_speed": 490.0485687341558,
+    "bandwidth": 2.9226637135488005,
+    "num_samples": 714,
+    "duration": 4.876249479113341
+  }
+}
