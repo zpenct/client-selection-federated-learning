@@ -10,6 +10,7 @@ Repository ini adalah lampiran kode dan data hasil eksperimen skripsi. Isinya si
 - [Desain Eksperimen](#desain-eksperimen)
 - [Temuan Utama](#temuan-utama)
 - [Struktur Repository](#struktur-repository)
+- [Dataset](#dataset)
 - [Setup](#setup)
 - [Menjalankan Eksperimen](#menjalankan-eksperimen)
 - [Format Output](#format-output)
@@ -105,9 +106,18 @@ Angka lengkap, uji statistik, dan figure ada di `results_system/analysis_n50/` d
 ├── tests/              # Unit test dan smoke test strategi
 ├── notebooks/          # analysis.ipynb dan figure hasil
 ├── results_system/     # Hasil mentah 90 eksperimen + ringkasan analisis
+├── data/               # (tidak ada di repo) partisi dataset, lihat bagian Dataset
 ├── requirements.txt
 └── setup_venv.sh
 ```
+
+## Dataset
+
+Dataset **tidak disertakan di repository ini** karena ukurannya besar (±3,8 GB terkompresi). Partisi MNIST dan CIFAR-10 yang sudah jadi (50 klien, Dirichlet α = 0,1 / 0,5 / 1,0, 5 seed) tersedia di Hugging Face:
+
+**[zpenct/cifar10-mnist-dirichlet-partition-n-50](https://huggingface.co/datasets/zpenct/cifar10-mnist-dirichlet-partition-n-50)**
+
+Dengan dataset ini kamu bisa langsung menjalankan eksperimen tanpa membuat partisi sendiri. Cara pakainya ada di bagian [Setup](#siapkan-data). Struktur file, format `.pt`, dan cara partisi dijelaskan di data card-nya.
 
 ## Setup
 
@@ -136,10 +146,35 @@ pip install -r requirements.txt
 $env:PYTHONPATH = $PWD
 ```
 
-### Siapkan data dan validasi (sekali saja, ±5–10 menit)
+### Siapkan data
+
+Pilih salah satu.
+
+**Opsi A — Unduh partisi siap pakai dari Hugging Face (disarankan)**
+
+Membutuhkan ±4 GB untuk unduhan dan ±12,5 GB setelah diekstrak.
+
+```bash
+pip install -U huggingface_hub
+hf download zpenct/cifar10-mnist-dirichlet-partition-n-50 data.zip --repo-type dataset --local-dir .
+unzip data.zip        # menghasilkan folder data/ di root repository
+```
+
+Di Windows PowerShell, ekstrak dengan `Expand-Archive data.zip -DestinationPath .` (lebih lambat, atau pakai 7-Zip / Git Bash `unzip`).
+
+Setelah diekstrak, struktur harus seperti `data/partitions/<dataset>/alpha<α>_seed<seed>_n50/client_<i>.pt` dan `data/raw/` (test set global). Folder `data/` sudah masuk `.gitignore`.
+
+**Opsi B — Buat partisi sendiri (±5–10 menit, mengunduh MNIST dan CIFAR-10 asli)**
 
 ```bash
 python experiments/prepare_data.py --num_clients 50 --datasets mnist cifar10 --seeds 42 123 456 789 1024
+```
+
+Partisi dibuat dengan seed yang tetap, jadi hasilnya seharusnya sama dengan dataset di Hugging Face.
+
+### Validasi setup
+
+```bash
 python experiments/validate.py
 ```
 
